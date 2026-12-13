@@ -2,18 +2,18 @@
   "articles": [
     {
       "id": 1,
+      "title": "Giá vàng tại Hàn Quốc hướng tới mức giảm mạnh nhất trong 12 năm",
+      "summary": "<a href=\"https://bnews.vn/gia-vang-tai-han-quoc-huong-toi-muc-giam-manh-nhat-trong-12-nam/466877.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2026/11/21/114105-gia-vang-giam-xuong-muc-thap-nhat-ke-tu-thang-9-2025.jpg\" width=\"180\" /></a>Giá vàng tại Hàn Quốc đang hướng tới mức giảm mạnh nhất kể từ khi bắt đầu được giao dịch trên Sàn giao dịch chứng khoán Hàn Quốc vào tháng 3/2014."
+    },
+    {
+      "id": 2,
       "title": "Chuyên gia: Giá vàng có thể khép lại năm 2026 với xu hướng tích cực hơn",
       "summary": "<a href=\"https://bnews.vn/chuyen-gia-gia-vang-co-the-khep-lai-nam-2026-voi-xu-huong-tich-cuc-hon/466745.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2025/03/19/175739-gia-vang-tang-ky-luc-vuot-98-trieu-dong-luong.jpg\" width=\"180\" /></a>Theo giới phân tích, giai đoạn khó khăn của giá vàng có thể đã qua và kim loại quý khép lại năm nay với xu hướng tích cực hơn."
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "Một tuần liên tục đảo chiều của giá vàng thế giới",
       "summary": "<a href=\"https://bnews.vn/mot-tuan-lien-tuc-dao-chieu-cua-gia-vang-the-gioi/466713.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2026/11/21/114048-gia-vang-giam-xuong-muc-thap-nhat-ke-tu-thang-9-2025.jpg\" width=\"180\" /></a>Tính chung cả tuần, giá vàng giảm khoảng 1,7%, sau khi đã tăng 3,7% trong tuần trước đó."
-    },
-    {
-      "id": 3,
-      "title": "Giá vàng hôm nay 12/12 cập nhật mới nhất",
-      "summary": "<a href=\"https://bnews.vn/gia-vang-hom-nay-12-12-cap-nhat-moi-nhat/466664.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2025/09/06/102301-gia-vang-the-gioi-cao-ky-luc.jpg\" width=\"180\" /></a>Liên tục cập nhật giá vàng thế giới và trong nước các thương hiệu Bảo Tín Minh Châu, vàng nhẫn, vàng miếng, vàng Rồng Thăng Long, vàng SJC, vàng DOJI, PNJ, vàng 9999, vàng 24K, vàng 24K."
     }
   ]
 }
