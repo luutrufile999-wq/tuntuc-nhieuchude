@@ -2,18 +2,18 @@
   "articles": [
     {
       "id": 1,
+      "title": "Vì sao Canada xây dựng lực lượng tình báo đối ngoại chuyên trách?",
+      "summary": "<a href=\"https://dantri.com.vn/the-gioi/vi-sao-canada-xay-dung-luc-luong-tinh-bao-doi-ngoai-chuyen-trach-20261216183630673.htm\"><img src=\"https://cdnphoto.dantri.com.vn/PgJ_ZyOAcExLqazKStbNGxrQnwQ=/2026/12/16/canadaafp11zonjpg-1761981061144-1797420898178.jpg\" /></a><br />(Dân trí) - Canada công bố Chiến lược tình báo công khai đầu tiên nhằm xây dựng năng lực tình báo đối ngoại chuyên trách, giảm phụ thuộc vào Mỹ và tự chủ trong đánh giá các rủi ro an ninh, kinh tế, địa chính trị."
+    },
+    {
+      "id": 2,
       "title": "Nhà tiên tri Nostradamus dự đoán “vận mệnh” thế giới năm 2027",
       "summary": "<a href=\"https://dantri.com.vn/the-gioi/nha-tien-tri-nostradamus-du-doan-van-menh-the-gioi-nam-2027-20261216211246289.htm\"><img src=\"https://cdnphoto.dantri.com.vn/93yFm4Ui8-gNgjUJsG5JXew39-8=/2026/12/16/nha-tien-tri-nostradamus-du-doan-van-menh-the-gioi-nam-2027-cropped-1797430242172.jpg\" /></a><br />(Dân trí) - Nhà tiên tri Pháp Michel de Nostredame, người từng có những dự đoán tương lai khá chính xác, đã đưa ra các dự báo về tình hình thế giới trong năm 2027."
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "Philippines: Phó Tổng thống Sara Duterte hy vọng được tuyên vô tội",
       "summary": "<a href=\"https://dantri.com.vn/the-gioi/philippines-pho-tong-thong-sara-duterte-hy-vong-duoc-tuyen-vo-toi-20261216193448360.htm\"><img src=\"https://cdnphoto.dantri.com.vn/HhRm7zhUv7Z7aRAiENljBuFkN7s=/2026/12/16/472-cropped-1797424405446.jpg\" /></a><br />(Dân trí) - Người phát ngôn của Phó Tổng thống Sara Duterte ngày 16/12 cho biết bà Duterte tin mình đã làm tất cả những gì có thể để chứng minh vô tội và đang cầu nguyện được tuyên trắng án."
-    },
-    {
-      "id": 3,
-      "title": "Phản ứng của Nga khi Tổng thống Ukraine nêu điều kiện từ chức",
-      "summary": "<a href=\"https://dantri.com.vn/the-gioi/phan-ung-cua-nga-khi-tong-thong-ukraine-neu-dieu-kien-tu-chuc-20261216193828213.htm\"><img src=\"https://cdnphoto.dantri.com.vn/rWlIaMt7kLmJaFYFsGSHGP2D1og=/2026/03/29/zelenskyafp-1774751172219.png\" /></a><br />(Dân trí) - Moscow sẽ xem xét thông tin liên quan đến tuyên bố của Tổng thống Ukraine Volodymyr Zelensky về việc ông sẵn sàng từ chức nếu Nga chấm dứt xung đột."
     }
   ]
 }
