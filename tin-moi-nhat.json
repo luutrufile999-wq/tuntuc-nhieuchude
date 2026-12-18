@@ -2,18 +2,18 @@
   "articles": [
     {
       "id": 1,
+      "title": "Hà Nội tạm cấm nhiều tuyến đường tối 19/12",
+      "summary": "<a href=\"https://dantri.com.vn/thoi-su/ha-noi-tam-cam-nhieu-tuyen-duong-toi-1912-20261218222041250.htm\"><img src=\"https://cdnphoto.dantri.com.vn/5HaMTsD8jyFKQO0TvYxLIIhTOcI=/2026/12/18/csgt-1797607116565.jpg\" /></a><br />(Dân trí) - Từ 19h đến 23h ngày 19/12, CSGT sẽ tạm cấm, hạn chế nhiều phương tiện để phục vụ chương trình cầu truyền hình trực tiếp \"Niềm tin thắng lợi\"."
+    },
+    {
+      "id": 2,
       "title": "Nga nêu lập trường về sử dụng vũ khí hạt nhân",
       "summary": "<a href=\"https://dantri.com.vn/the-gioi/nga-neu-lap-truong-ve-su-dung-vu-khi-hat-nhan-20261218222636847.htm\"><img src=\"https://cdnphoto.dantri.com.vn/g7cJHbWTNW3FUAVUEBws3bkEniE=/2026/12/18/hat-nhan-ngareuters-1699188134993-1731992666634-1797607459686.jpg\" /></a><br />(Dân trí) - Nga nhắc lại học thuyết vũ khí hạt nhân, trong đó quy định các trường hợp Moscow sử dụng loại vũ khí này."
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "Thể Công Viettel hòa HA Gia Lai trong trận đấu có 3 bàn thắng bị từ chối",
       "summary": "<a href=\"https://dantri.com.vn/the-thao/the-cong-viettel-hoa-ha-gia-lai-trong-tran-dau-co-3-ban-thang-bi-tu-choi-20261218215726452.htm\"><img src=\"https://cdnphoto.dantri.com.vn/VkpcKSUMioRAQfdFiHQhkchgikY=/2026/12/18/ha-gia-lai-7-edited-cropped-1797605406166.jpg\" /></a><br />(Dân trí) - CLB Thể Công Viettel đã trải qua trận đấu nhọc nhằn trước HA Gia Lai và chỉ giành được một điểm trên sân nhà Hàng Đẫy ở vòng 12 V-League 2026-2027 diễn ra tối 18/12."
-    },
-    {
-      "id": 3,
-      "title": "Iran cảnh báo tăng yêu cầu đàm phán nếu Mỹ tiếp tục áp đặt trừng phạt",
-      "summary": "<a href=\"https://dantri.com.vn/the-gioi/iran-canh-bao-tang-yeu-cau-dam-phan-neu-my-tiep-tuc-ap-dat-trung-phat-20261218183227557.htm\"><img src=\"https://cdnphoto.dantri.com.vn/js6cZl1h234HJr1ZtFRePJPDGno=/2026/12/18/491-cropped-1797593441860.jpg\" /></a><br />(Dân trí) - Ngoại trưởng Iran cảnh báo Tehran sẽ đưa ra các điều kiện cứng rắn hơn nếu Washington tiếp tục tiếp tục gia tăng sức ép và trừng phạt trong bối cảnh hai bên chưa tiến hành đàm phán nghiêm túc."
     }
   ]
 }
