@@ -2,18 +2,18 @@
   "articles": [
     {
       "id": 1,
+      "title": "Ukraine đề nghị mở rộng lệnh ngừng bắn với Nga",
+      "summary": "<a href=\"https://dantri.com.vn/the-gioi/ukraine-de-nghi-mo-rong-lenh-ngung-ban-voi-nga-20261219055506003.htm\"><img src=\"https://cdnphoto.dantri.com.vn/uSr3qThhMCzJjjYj8nd5TFpqPjA=/2026/08/09/tong-thong-ukraine-zelensky-afp11zon-1786239000817.jpg\" /></a><br />(Dân trí) - Tổng thống Ukraine Volodymyr Zelensky cho biết nước này ủng hộ đề xuất của Tổng thống Pháp Emmanuel Macron về một lệnh ngừng bắn không gián đoạn trong dịp Giáng sinh và Năm mới."
+    },
+    {
+      "id": 2,
       "title": "Nga nêu lập trường về sử dụng vũ khí hạt nhân",
       "summary": "<a href=\"https://dantri.com.vn/the-gioi/nga-neu-lap-truong-ve-su-dung-vu-khi-hat-nhan-20261218222636847.htm\"><img src=\"https://cdnphoto.dantri.com.vn/g7cJHbWTNW3FUAVUEBws3bkEniE=/2026/12/18/hat-nhan-ngareuters-1699188134993-1731992666634-1797607459686.jpg\" /></a><br />(Dân trí) - Nga nhắc lại học thuyết vũ khí hạt nhân, trong đó quy định các trường hợp Moscow sử dụng loại vũ khí này."
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "Iran cảnh báo tăng yêu cầu đàm phán nếu Mỹ tiếp tục áp đặt trừng phạt",
       "summary": "<a href=\"https://dantri.com.vn/the-gioi/iran-canh-bao-tang-yeu-cau-dam-phan-neu-my-tiep-tuc-ap-dat-trung-phat-20261218183227557.htm\"><img src=\"https://cdnphoto.dantri.com.vn/js6cZl1h234HJr1ZtFRePJPDGno=/2026/12/18/491-cropped-1797593441860.jpg\" /></a><br />(Dân trí) - Ngoại trưởng Iran cảnh báo Tehran sẽ đưa ra các điều kiện cứng rắn hơn nếu Washington tiếp tục tiếp tục gia tăng sức ép và trừng phạt trong bối cảnh hai bên chưa tiến hành đàm phán nghiêm túc."
-    },
-    {
-      "id": 3,
-      "title": "Thái tử Ả rập Xê út được tặng đồng tiền vàng tím đầu tiên trên thế giới",
-      "summary": "<a href=\"https://dantri.com.vn/the-gioi/thai-tu-a-rap-xe-ut-duoc-tang-dong-tien-vang-tim-dau-tien-tren-the-gioi-20261218201451925.htm\"><img src=\"https://cdnphoto.dantri.com.vn/Ob9ypxAHHF-upaqyWazOuXaPtYI=/2026/12/18/492-cropped-1797599464734.jpg\" /></a><br />(Dân trí) - Thái tử kiêm Thủ tướng Ả rập Xê út Mohammed bin Salman vừa nhận được mẫu đồng tiền xu vàng tím đầu tiên trên thế giới, nhân dịp kỷ niệm 300 năm ngày thành lập nhà nước Ả Rập Xê Út thứ nhất."
     }
   ]
 }
