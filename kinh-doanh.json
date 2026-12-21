@@ -2,18 +2,18 @@
   "articles": [
     {
       "id": 1,
+      "title": "Một năm sôi nổi Diễn đàn ESG Việt Nam 2026: Từ đối thoại đến hành động",
+      "summary": "<a href=\"https://dantri.com.vn/kinh-doanh/mot-nam-soi-noi-dien-dan-esg-viet-nam-2026-tu-doi-thoai-den-hanh-dong-20261219113331167.htm\"><img src=\"https://cdnphoto.dantri.com.vn/qE0wuQ4Fdt4OxteoMX4VIrAEJLw=/2026/12/19/esg-1797653044119.jpg\" /></a><br />(Dân trí) - Từ quản trị, huy động vốn đến tự động hóa và kết nối chuỗi cung ứng, Diễn đàn ESG Việt Nam 2026 đưa phát triển bền vững vào thực tiễn kinh doanh."
+    },
+    {
+      "id": 2,
       "title": "Sau mốc kỷ lục, ngành rau quả Việt hướng đến mục tiêu 12 tỷ USD năm 2027",
       "summary": "<a href=\"https://dantri.com.vn/kinh-doanh/sau-moc-ky-luc-nganh-rau-qua-viet-huong-den-muc-tieu-12-ty-usd-nam-2027-20261221195431557.htm\"><img src=\"https://cdnphoto.dantri.com.vn/aJLDntmX4HbRlLyludi0FRCp_9Q=/2026/11/13/sau-rieng-1311-cropped-1794541815350.jpg\" /></a><br />(Dân trí) - Ngành hàng rau quả ghi nhận bước ngoặt lịch sử khi xuất khẩu cả năm 2026 ước đạt 10,1 tỷ USD, tạo bệ phóng để tăng tốc lên 12 tỷ USD năm 2027."
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "Thủ tướng yêu cầu Bộ Công Thương khẩn trương trình đề án tái cơ cấu EVN",
       "summary": "<a href=\"https://dantri.com.vn/kinh-doanh/thu-tuong-yeu-cau-bo-cong-thuong-khan-truong-trinh-de-an-tai-co-cau-evn-20261221202025937.htm\"><img src=\"https://cdnphoto.dantri.com.vn/w2Miz_mXy8FkZV7k61bVa9b3AVE=/2026/10/14/vnf-evn-cropped-1791973087443.jpg\" /></a><br />(Dân trí) - Thủ tướng Lê Minh Hưng yêu cầu khẩn trương trình đề án tái cơ cấu ngành điện, trong đó có tái cơ cấu EVN và xem xét tách hệ thống truyền tải điện hoạt động độc lập."
-    },
-    {
-      "id": 3,
-      "title": "Cuối năm, hàng không Việt ồ ạt mở mới chặng bay quốc tế, giá vé ra sao?",
-      "summary": "<a href=\"https://dantri.com.vn/kinh-doanh/cuoi-nam-hang-khong-viet-o-at-mo-moi-chang-bay-quoc-te-gia-ve-ra-sao-20261221184820478.htm\"><img src=\"https://cdnphoto.dantri.com.vn/R7_bqfcP8Vn9DJCucavSAT49jSY=/2026/12/21/hinh-4-1-1797853119386.jpg\" /></a><br />(Dân trí) - Trong vài ngày qua, nhiều hãng hàng không Việt đồng loạt khai trương đường bay quốc tế mới. Đáng chú ý, có chặng bay sang Trung Quốc được bán với giá thấp hơn vé máy bay nội địa cùng ngày."
     }
   ]
 }
