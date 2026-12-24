@@ -2,18 +2,18 @@
   "articles": [
     {
       "id": 1,
+      "title": "Giá vàng nhích nhẹ, neo quanh mức thấp nhất trong 4 tuần",
+      "summary": "<a href=\"https://bnews.vn/gia-vang-nhich-nhe-neo-quanh-muc-thap-nhat-trong-4-tuan/468417.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2025/04/23/104554-gia-vang-the-gioi-vuot-moc-3-500-usd-ounce.jpg\" width=\"180\" /></a>Giá vàng tăng nhẹ trong phiên 23/12, nhưng vẫn dao động gần mức thấp nhất trong 4 tuần, khi số liệu lạm phát Mỹ thấp hơn dự kiến."
+    },
+    {
+      "id": 2,
       "title": "Giá vàng hôm nay 24/12 cập nhật mới nhất",
       "summary": "<a href=\"https://bnews.vn/gia-vang-hom-nay-24-12-cap-nhat-moi-nhat/468317.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2025/09/09/155444-sau-tang-nong-gia-vang-giam-hon-1-trieu-dong-luong.jpg\" width=\"180\" /></a>Liên tục cập nhật giá vàng thế giới và trong nước các thương hiệu Bảo Tín Minh Châu, vàng nhẫn, vàng miếng, vàng Rồng Thăng Long, vàng SJC, vàng DOJI, PNJ, vàng 9999, vàng 24K, vàng 24K."
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "Cập nhật giá vàng chiều 23/12 các thương hiệu SJC, Bảo Tín Minh Châu, DOJI, Phú Quý",
       "summary": "<a href=\"https://bnews.vn/cap-nhat-gia-vang-chieu-23-12-cac-thuong-hieu-sjc-bao-tin-minh-chau-doji-phu-quy/468316.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Small/2017/09/27/100316_gia-vang-giam-nhe-sau-nhieu-ngay-tang-gia.jpg\" width=\"180\" /></a>Cập nhật mới nhất giá vàng chiều 23/12, giá vàng trong nước và thế giới ít biến động."
-    },
-    {
-      "id": 3,
-      "title": "Giá vàng đi ngang khi thị trường chờ số liệu lạm phát của Mỹ",
-      "summary": "<a href=\"https://bnews.vn/gia-vang-di-ngang-khi-thi-truong-cho-so-lieu-lam-phat-cua-my/468366.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2026/08/25/155234-gia-vang-on-dinh-dau-chau-a-bien-dong-nhe-trong-phien-giao-dich-dau-tuan.jpg\" width=\"180\" /></a>Theo công cụ FedWatch của CME, các nhà giao dịch nhận định có 84% khả năng Mỹ sẽ tăng lãi suất trong tháng 1/2027."
     }
   ]
 }
