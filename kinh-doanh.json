@@ -2,18 +2,18 @@
   "articles": [
     {
       "id": 1,
+      "title": "Hết ưu đãi thuế VAT 8% từ 2027, một loạt việc hộ kinh doanh cần làm ngay",
+      "summary": "<a href=\"https://dantri.com.vn/kinh-doanh/het-uu-dai-thue-vat-8-tu-2027-mot-loat-viec-ho-kinh-doanh-can-lam-ngay-20261227215813742.htm\"><img src=\"https://cdnphoto.dantri.com.vn/JGng3pki4DDWQRca9pwS7zbpg8o=/2026/12/27/thue-ho-kinh-doanh-edited-1798382147701.jpg\" /></a><br />(Dân trí) - Chính sách giảm 2% thuế VAT xuống 8% và giảm 20% mức tỷ lệ tính thuế với hộ kinh doanh kết thúc cuối năm 2026, kéo theo loạt việc cần rà soát để tránh phát sinh."
+    },
+    {
+      "id": 2,
       "title": "Gần 6 tháng sau vụ buôn lậu kim cương, P-Lab bất ngờ thay Chủ tịch công ty",
       "summary": "<a href=\"https://dantri.com.vn/kinh-doanh/gan-6-thang-sau-vu-buon-lau-kim-cuong-p-lab-bat-ngo-thay-chu-tich-cong-ty-20261227205437115.htm\"><img src=\"https://cdnphoto.dantri.com.vn/pa1AEwlY7YI7oPRWDB446h4jQd4=/2026/12/27/pnj-lab-cropped-1798379541269.jpg\" /></a><br />(Dân trí) - Gần 6 tháng sau vụ án buôn lậu kim cương, P-Lab - công ty giám định do PNJ sở hữu 100% - bất ngờ đổi Chủ tịch. Đáng chú ý, trong khi công ty PNJ giảm mạnh nhân sự, P-Lab lại tăng người."
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "Dự báo bất ngờ về ngân hàng lãi cao nhất Việt Nam 2026",
       "summary": "<a href=\"https://dantri.com.vn/kinh-doanh/du-bao-bat-ngo-ve-ngan-hang-lai-cao-nhat-viet-nam-2026-20261227203320594.htm\"><img src=\"https://cdnphoto.dantri.com.vn/6v6jyHYLtSxeiYYS04cYtQyzTEg=/2026/11/26/giao-dich-tien-tai-ngan-hang-manh-quan-cropped-cropped-1795703397073.jpg\" /></a><br />(Dân trí) - Lợi nhuận ngân hàng 2026 được các công ty chứng khoán dự báo duy trì đà tăng trưởng tích cực, tín dụng tiếp tục đóng vai trò bệ đỡ. Trong đó, vị trí quán quân được dự báo có thay đổi."
-    },
-    {
-      "id": 3,
-      "title": "CEO Jensen Huang: 99% việc chống tin tặc có thể dùng AI miễn phí",
-      "summary": "<a href=\"https://dantri.com.vn/kinh-doanh/ceo-jensen-huang-99-viec-chong-tin-tac-co-the-dung-ai-mien-phi-20261227174642705.htm\"><img src=\"https://cdnphoto.dantri.com.vn/smIPOc4Tpj0Uf7pubg4uFfE2IfQ=/2026/12/27/gettyimages-huang-1798368067313.webp\" /></a><br />(Dân trí) - Trước làn sóng tin tặc tận dụng trí tuệ nhân tạo (AI) để tấn công, CEO Nvidia và CEO Microsoft cùng kêu gọi phát triển công cụ phòng thủ AI chi phí thấp, tránh đẩy gánh nặng bảo mật lên doanh nghiệp."
     }
   ]
 }
