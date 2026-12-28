@@ -2,18 +2,18 @@
   "articles": [
     {
       "id": 1,
+      "title": "Giá vàng giảm khi căng thẳng địa chính trị tạo áp lực lên thị trường",
+      "summary": "<a href=\"https://bnews.vn/gia-vang-giam-khi-cang-thang-dia-chinh-tri-tao-ap-luc-len-thi-truong/468898.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2021/06/07/ttxvn20200414-gia-vang.jpg\" width=\"180\" /></a>Giá vàng thế giới giảm nhẹ trong phiên giao dịch sáng 28/12, khi giới đầu tư theo dõi các cuộc xung đột mới tại Trung Đông và những chuyển động chính sách từ Mỹ."
+    },
+    {
+      "id": 2,
       "title": "Cơ hội phục hồi của giá vàng vẫn chịu sức ép từ chính sách của Fed",
       "summary": "<a href=\"https://bnews.vn/co-hoi-phuc-hoi-cua-gia-vang-van-chiu-suc-ep-tu-chinh-sach-cua-fed/468748.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2026/11/21/114048-gia-vang-giam-xuong-muc-thap-nhat-ke-tu-thang-9-2025.jpg\" width=\"180\" /></a>Triển vọng tăng giá vẫn đối mặt với không ít thách thức khi Fed có thể tiếp tục thắt chặt chính sách tiền tệ vào đầu năm tới."
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "Giá vàng giảm tuần thứ ba liên tiếp",
       "summary": "<a href=\"https://bnews.vn/gia-vang-giam-tuan-thu-ba-lien-tiep/468727.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2026/08/13/162855-gia-vang-len-muc-cao-nhat-trong-hon-2-thang.jpg\" width=\"180\" /></a>Thị trường vàng đã kéo dài chuỗi giảm giá sang tuần thứ ba liên tiếp, với mức giảm khoảng 0,6% trong tuần này."
-    },
-    {
-      "id": 3,
-      "title": "Giá vàng hôm nay 26/12 cập nhật mới nhất",
-      "summary": "<a href=\"https://bnews.vn/gia-vang-hom-nay-26-12-cap-nhat-moi-nhat/468707.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2026/08/19/112038-gia-vang-the-gioi-giam-do-lo-ngai-lam-phat.jpg\" width=\"180\" /></a>Liên tục cập nhật giá vàng thế giới và trong nước các thương hiệu Bảo Tín Minh Châu, vàng nhẫn, vàng miếng, vàng Rồng Thăng Long, vàng SJC, vàng DOJI, PNJ, vàng 9999, vàng 24K, vàng 24K."
     }
   ]
 }
