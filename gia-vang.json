@@ -2,18 +2,18 @@
   "articles": [
     {
       "id": 1,
+      "title": "Giá vàng thế giới năm 2026 giảm mạnh nhất kể từ 2013",
+      "summary": "<a href=\"https://bnews.vn/gia-vang-the-gioi-nam-2026-giam-manh-nhat-ke-tu-2013/469573.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2026/11/10/210838-gia-vang-the-gioi-tang-hon-1-.jpg\" width=\"180\" /></a>Thị trường vàng đã trải qua năm 2026 nhiều thăng trầm, từ chỗ tăng giá mạnh và vượt trội hơn hầu hết các tài sản khác hồi đầu năm, kim loại này đã mất đà vào cuối năm."
+    },
+    {
+      "id": 2,
       "title": "Giá vàng khép lại năm 2026 giảm hơn 20 triệu đồng/lượng",
       "summary": "<a href=\"https://bnews.vn/gia-vang-khep-lai-nam-2026-giam-hon-20-trieu-dong-luong/469487.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2026/06/16/img-8697-20260616062255.jpg\" width=\"180\" /></a>Cập nhật mới nhất giá vàng chiều 31/12, giá vàng trong nước đảo chiều tăng so với đầu giờ sáng."
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "Giá vàng thế giới hướng tới năm giảm mạnh nhất kể từ năm 2013",
       "summary": "<a href=\"https://bnews.vn/gia-vang-the-gioi-huong-toi-nam-giam-manh-nhat-ke-tu-nam-2013/469460.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2026/11/21/114048-gia-vang-giam-xuong-muc-thap-nhat-ke-tu-thang-9-2025.jpg\" width=\"180\" /></a>Giá vàng thế giới trên đà khép lại một năm đầy sóng gió với mức giảm hàng năm mạnh nhất trong 13 năm qua."
-    },
-    {
-      "id": 3,
-      "title": "Giá vàng chìm trong vùng đáy 5 tuần",
-      "summary": "<a href=\"https://bnews.vn/gia-vang-chim-trong-vung-day-5-tuan/469359.html\"><img height=\"120\" src=\"https://image.bnews.vn/MediaUpload/Medium/2025/05/17/123710-gia-va-ng-the-gio-i-vuo-t-muc-3-410-usd-ounce.jpg\" width=\"180\" /></a>Giá vàng giảm và dao động quanh mức thấp nhất trong 5 tuần trong phiên 30/12 (giờ GMT), do chịu sức ép từ đồng USD mạnh hơn và kỳ vọng Cục Dự trữ Liên bang Mỹ (Fed) sẽ tiếp tục tăng lãi suất."
     }
   ]
 }
